@@ -1,0 +1,16 @@
+name: Evals
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 1"   # Mondays 03:00 UTC
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v3
+      - run: uv sync --all-packages
+      # Add per-project eval commands as projects mature, e.g.:
+      # - run: uv run python projects/rag-assistant/evals/run.py
+      - run: echo "No project evals registered yet."

@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+
+# Notebooks and data
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+*.parquet
+*.sqlite
+*.db
+
+# Models and vector stores
+*.gguf
+*.safetensors
+*.bin
+chroma/
+.chroma/
+models/
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

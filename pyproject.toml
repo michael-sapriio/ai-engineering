@@ -1,0 +1,28 @@
+[project]
+name = "ai-engineering"
+version = "0.1.0"
+description = "AI engineering portfolio: curriculum, shared libs, and deployable projects"
+requires-python = ">=3.11"
+dependencies = ["llm-client", "eval-kit", "guardrails-kit"]
+
+[tool.uv.workspace]
+members = ["libs/*"]
+
+[tool.uv.sources]
+llm-client = { workspace = true }
+eval-kit = { workspace = true }
+guardrails-kit = { workspace = true }
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "pre-commit>=3.8"]
+
+[tool.pytest.ini_options]
+testpaths = ["libs", "modules"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

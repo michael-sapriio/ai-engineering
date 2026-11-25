@@ -1,0 +1,8 @@
+llm:
+  provider: ollama
+  model: llama3.1:8b
+  temperature: 0.0
+  max_tokens: 1024
+limits:
+  max_cost_per_request_usd: 0.05
+  timeout_seconds: 60

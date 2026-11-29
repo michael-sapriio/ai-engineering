@@ -19,9 +19,9 @@ Code flows one way: `modules/` -> `libs/` -> `projects/`. Projects never import 
 | # | Module | Status | Headline result |
 |---|---|---|---|
 | 00 | Foundations | Planned | - |
-| 01 | LLM fundamentals | Planned | - |
+| 01 | LLM fundamentals | In progress | - |
 | 02 | Structured outputs | Planned | - |
-| 03 | RAG | Planned | - |
+| 03 | RAG | In progress | - |
 | 04 | Agents | Planned | - |
 | 05 | Evaluation | Planned | - |
 | 06 | Fine-tuning and local models | Planned | - |

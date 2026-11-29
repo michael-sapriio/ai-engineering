@@ -2,7 +2,7 @@
 
 **Scope:** Chunking, hybrid retrieval, reranking, citations, retrieval metrics
 
-**Status:** Planned
+**Status:** In progress
 
 ## Question this module answers
 TBD

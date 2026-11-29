@@ -14,7 +14,7 @@ eval-kit = { workspace = true }
 guardrails-kit = { workspace = true }
 
 [dependency-groups]
-dev = ["pytest>=8", "ruff>=0.6", "pre-commit>=3.8", "numpy>=1.26"]
+dev = ["pytest>=8", "ruff>=0.6", "pre-commit>=3.8", "numpy>=1.26", "qdrant-client>=1.10"]
 
 [tool.pytest.ini_options]
 testpaths = ["libs", "modules"]

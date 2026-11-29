@@ -2,7 +2,7 @@
 
 **Scope:** Tokenization, embeddings, sampling, context limits, cost and latency math
 
-**Status:** Planned
+**Status:** In progress
 
 ## Question this module answers
 TBD

@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How many days of annual leave do I get per year?",
+    "expected_section": "Leave Policy",
+    "must_contain": "24 days"
+  },
+  {
+    "question": "Do I need a medical certificate for sick leave?",
+    "expected_section": "Leave Policy",
+    "must_contain": "medical certificate"
+  },
+  {
+    "question": "How much is the home office stipend?",
+    "expected_section": "Remote Work",
+    "must_contain": "500 USD"
+  },
+  {
+    "question": "Which days are the office anchor days?",
+    "expected_section": "Remote Work",
+    "must_contain": "Tuesday"
+  },
+  {
+    "question": "What is the daily meal limit when travelling?",
+    "expected_section": "Expenses and Travel",
+    "must_contain": "60 USD"
+  },
+  {
+    "question": "Within how many days must expense claims be submitted?",
+    "expected_section": "Expenses and Travel",
+    "must_contain": "30 days"
+  },
+  {
+    "question": "What should I do if my laptop is lost or stolen?",
+    "expected_section": "Information Security",
+    "must_contain": "within 1 hour"
+  },
+  {
+    "question": "How often are performance reviews held?",
+    "expected_section": "Performance Reviews",
+    "must_contain": "twice a year"
+  }
+]

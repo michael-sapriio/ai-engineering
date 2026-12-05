@@ -1,0 +1,116 @@
+[
+  {
+    "question": "How long does the password reset link stay valid?",
+    "fact": "expires after 30 minutes",
+    "section": "FAQ",
+    "kind": "faq"
+  },
+  {
+    "question": "How many working days does laptop approval take?",
+    "fact": "within 3 working days",
+    "section": "FAQ",
+    "kind": "faq"
+  },
+  {
+    "question": "When are payslips published?",
+    "fact": "25th of every month",
+    "section": "FAQ",
+    "kind": "faq"
+  },
+  {
+    "question": "Until what time must a guest be registered?",
+    "fact": "before 17:00",
+    "section": "FAQ",
+    "kind": "faq"
+  },
+  {
+    "question": "How far in advance must business travel be booked?",
+    "fact": "at least 14 days before departure",
+    "section": "Travel Policy > Booking",
+    "kind": "prose"
+  },
+  {
+    "question": "When may premium economy be booked?",
+    "fact": "6 hours or longer",
+    "section": "Travel Policy > Booking",
+    "kind": "prose"
+  },
+  {
+    "question": "How much is the dependent travel stipend?",
+    "fact": "It is 300 USD per trip",
+    "section": "Travel Policy > Exceptions",
+    "kind": "prose"
+  },
+  {
+    "question": "What is the hotel limit per night in Tier 2 cities?",
+    "fact": "Tier 2 (Chicago, Berlin, Bangalore) | 160 USD",
+    "section": "Travel Policy > Reimbursement limits",
+    "kind": "table"
+  },
+  {
+    "question": "How much can I spend on meals per day in Tier 3 cities?",
+    "fact": "Tier 3 (all other cities) | 120 USD | 45 USD",
+    "section": "Travel Policy > Reimbursement limits",
+    "kind": "table"
+  },
+  {
+    "question": "Who must approve exceptions to travel rules?",
+    "fact": "Finance Director",
+    "section": "Travel Policy > Exceptions",
+    "kind": "prose"
+  },
+  {
+    "question": "When should I page the on-call engineer?",
+    "fact": "exceeds 5% for 10 minutes",
+    "section": "Incident Runbook",
+    "kind": "runbook"
+  },
+  {
+    "question": "Which command restarts the payments API deployment?",
+    "fact": "kubectl rollout restart deployment/payments-api -n payments",
+    "section": "Incident Runbook",
+    "kind": "runbook"
+  },
+  {
+    "question": "When do I escalate to the Incident Commander?",
+    "fact": "within 15 minutes",
+    "section": "Incident Runbook",
+    "kind": "runbook"
+  },
+  {
+    "question": "How long are audit logs kept?",
+    "fact": "Audit logs are kept for 400 days",
+    "section": "Data Retention Specification > Logs > Audit logs",
+    "kind": "spec"
+  },
+  {
+    "question": "When are backups of closed accounts purged?",
+    "fact": "purged within 35 days",
+    "section": "Data Retention Specification > Customer data > Closed accounts",
+    "kind": "spec"
+  },
+  {
+    "question": "How long is active account data retained?",
+    "fact": "plus 90 days",
+    "section": "Data Retention Specification > Customer data > Active accounts",
+    "kind": "spec"
+  },
+  {
+    "question": "What is the budget cap for the analytics contract?",
+    "fact": "40,000 USD",
+    "section": "Vendor Review Notes",
+    "kind": "notes"
+  },
+  {
+    "question": "When is the renewal decision due?",
+    "fact": "14 March",
+    "section": "Vendor Review Notes",
+    "kind": "notes"
+  },
+  {
+    "question": "How long should the pilot run?",
+    "fact": "pilot of 8 weeks",
+    "section": "Vendor Review Notes",
+    "kind": "notes"
+  }
+]

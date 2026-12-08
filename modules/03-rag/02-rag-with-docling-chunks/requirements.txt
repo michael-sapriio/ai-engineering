@@ -1,0 +1,10 @@
+# Version ranges (not exact pins). After your first successful run, freeze your own lock file:
+#   pip freeze > requirements.lock.txt
+docling>=2.53,<3                  # docling-hierarchical-pdf requires docling>=2.53
+docling-core[chunking]>=2.0,<3    # HierarchicalChunker needs the "chunking" extra (tree-sitter)
+docling-hierarchical-pdf>=0.2,<1
+sentence-transformers>=3.0,<7
+qdrant-client>=1.10,<2            # query_points() and collection_exists() need >=1.10
+groq>=0.11,<2
+python-dotenv>=1.0,<2
+ipykernel>=6.0

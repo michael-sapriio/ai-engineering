@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Local vector store and downloaded data
+qdrant_data/
+data/*
+!data/.gitkeep
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/

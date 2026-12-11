@@ -1,0 +1,42 @@
+[project]
+name = "sql-rag"
+version = "0.1.0"
+description = "Notebook template: sql-rag"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "langchain-classic>=1.1.0",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.2",
+    "langchain-groq>=1.2.1",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "sqlalchemy>=2.1.10",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.7",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-include = ["*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+# Notebooks import where they use things, and print a lot
+"*.ipynb" = ["E402", "E501", "B018"]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+addopts = "-ra"
+
+[tool.uv]
+package = false

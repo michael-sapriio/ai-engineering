@@ -26,6 +26,8 @@ dev = [
     "langchain-groq>=1.2.1",
     "python-dotenv>=1.2.4",
     "langchain>=1.7.1",
+    "yfinance>=1.9.0",
+    "wikipedia>=1.4.0",
 ]
 
 [tool.pytest.ini_options]
